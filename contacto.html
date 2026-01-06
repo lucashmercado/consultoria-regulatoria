@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contacte a nuestros especialistas en asuntos regulatorios y registros sanitarios en Argentina. Consulta gratuita sobre ANMAT, SENASA, envases y rotulado.">
+    <meta name="keywords"
+        content="contacto consultoría regulatoria, consulta ANMAT, asesoramiento registros sanitarios">
+    <meta name="author" content="Consultoría Regulatoria">
+
+    <meta property="og:title" content="Contacto | Consultoría Regulatoria Argentina">
+    <meta property="og:description"
+        content="Solicite una consulta gratuita con nuestros especialistas en asuntos regulatorios.">
+    <meta property="og:type" content="website">
+
+    <link rel="canonical" href="https://www.consultoriaregulatoriaargentina.com/contacto">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Contacto | Consultoría Regulatoria Argentina</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.html" class="nav-logo">Consultoría Regulatoria</a>
+
+                <button class="nav-toggle" aria-label="Abrir menú de navegación">
+                    <span class="nav-toggle-icon"></span>
+                </button>
+
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="consultoria-regulatoria.html" class="nav-link">Consultoría</a></li>
+                    <li class="nav-item"><a href="registros-sanitarios-anmat.html" class="nav-link">ANMAT</a></li>
+                    <li class="nav-item"><a href="registros-productos-importados.html" class="nav-link">Importados</a>
+                    </li>
+                    <li class="nav-item"><a href="preguntas-frecuentes.html" class="nav-link">FAQs</a></li>
+                    <li class="nav-item"><a href="contacto.html" class="nav-link active">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-sm">
+            <div class="container">
+                <nav class="breadcrumbs" aria-label="Breadcrumb">
+                    <a href="index.html" class="breadcrumb-link">Inicio</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="breadcrumb-current">Contacto</span>
+                </nav>
+            </div>
+        </section>
+
+        <section class="section-sm" style="background-color: var(--color-off-white);">
+            <div class="container text-center">
+                <h1>Contáctenos</h1>
+                <p class="text-lg">Solicite una consulta gratuita con nuestros especialistas en asuntos regulatorios</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3xl); align-items: start;">
+                    <!-- Formulario -->
+                    <div>
+                        <h2>Envíenos su Consulta</h2>
+                        <p class="text-muted mb-xl">Complete el formulario y nos pondremos en contacto a la brevedad</p>
+
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="nombre" class="form-label">Nombre y Apellido *</label>
+                                <input type="text" id="nombre" name="nombre" class="form-input" required>
+                                <span class="form-error">Por favor ingrese su nombre</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="empresa" class="form-label">Empresa</label>
+                                <input type="text" id="empresa" name="empresa" class="form-input">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email *</label>
+                                <input type="email" id="email" name="email" class="form-input" required>
+                                <span class="form-error">Por favor ingrese un email válido</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="telefono" class="form-label">Teléfono *</label>
+                                <input type="tel" id="telefono" name="telefono" class="form-input" required>
+                                <span class="form-error">Por favor ingrese un teléfono válido</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="servicio" class="form-label">Servicio de Interés</label>
+                                <select id="servicio" name="servicio" class="form-select">
+                                    <option value="">Seleccione un servicio</option>
+                                    <option value="consultoria">Consultoría Regulatoria</option>
+                                    <option value="anmat">Registros ANMAT</option>
+                                    <option value="importados">Productos Importados</option>
+                                    <option value="envases">Envases en Contacto con Alimentos</option>
+                                    <option value="rotulos">Rótulos y Normativa</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="mensaje" class="form-label">Mensaje *</label>
+                                <textarea id="mensaje" name="mensaje" class="form-textarea" required
+                                    placeholder="Cuéntenos sobre su proyecto o consulta..."></textarea>
+                                <span class="form-error">Por favor ingrese su mensaje</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Enviar
+                                Consulta</button>
+                        </form>
+                    </div>
+
+                    <!-- Información de Contacto -->
+                    <div>
+                        <h2>Información de Contacto</h2>
+                        <p class="text-muted mb-xl">Estamos disponibles para responder sus consultas</p>
+
+                        <div class="service-card mb-lg">
+                            <div class="service-icon">📧</div>
+                            <h3>Email</h3>
+                            <p>info@consultoriaregulatoriaargentina.com</p>
+                            <p class="text-muted text-sm">Respondemos en menos de 24 horas hábiles</p>
+                        </div>
+
+                        <div class="service-card mb-lg">
+                            <div class="service-icon">📱</div>
+                            <h3>WhatsApp</h3>
+                            <p>+54 9 11 XXXX-XXXX</p>
+                            <p class="text-muted text-sm">Lunes a Viernes de 9:00 a 18:00 hs</p>
+                            <a href="https://wa.me/5491XXXXXXXXX?text=Hola,%20necesito%20información"
+                                class="btn btn-accent mt-md" target="_blank" rel="noopener noreferrer">
+                                Enviar Mensaje por WhatsApp
+                            </a>
+                        </div>
+
+                        <div class="service-card mb-lg">
+                            <div class="service-icon">📍</div>
+                            <h3>Ubicación</h3>
+                            <p>Buenos Aires, Argentina</p>
+                            <p class="text-muted text-sm">Atención presencial con cita previa</p>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-icon">🕐</div>
+                            <h3>Horario de Atención</h3>
+                            <p><strong>Lunes a Viernes:</strong> 9:00 - 18:00 hs</p>
+                            <p class="text-muted text-sm">Consultas fuera de horario: envíenos un email</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Responsive: Stack on mobile -->
+        <style>
+            @media (max-width: 768px) {
+                section .container>div[style*="grid-template-columns"] {
+                    grid-template-columns: 1fr !important;
+                }
+            }
+        </style>
+
+        <!-- Servicios Destacados -->
+        <section class="section" style="background-color: var(--color-off-white);">
+            <div class="container">
+                <h2 class="text-center">¿En Qué Podemos Ayudarlo?</h2>
+                <p class="text-center text-muted mb-2xl">Nuestros servicios especializados</p>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">📋</div>
+                        <h3>Consultoría Regulatoria</h3>
+                        <p>Asesoramiento estratégico integral en asuntos regulatorios.</p>
+                        <a href="consultoria-regulatoria.html" class="service-link">Ver más →</a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🏥</div>
+                        <h3>Registros ANMAT</h3>
+                        <p>Gestión de RNPA, RNE, RPPA y otros registros sanitarios.</p>
+                        <a href="registros-sanitarios-anmat.html" class="service-link">Ver más →</a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🌎</div>
+                        <h3>Productos Importados</h3>
+                        <p>Tramitación de registros para productos importados.</p>
+                        <a href="registros-productos-importados.html" class="service-link">Ver más →</a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">📦</div>
+                        <h3>Envases Alimentarios</h3>
+                        <p>Certificación de materiales en contacto con alimentos.</p>
+                        <a href="envases-contacto-alimentos.html" class="service-link">Ver más →</a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🏷️</div>
+                        <h3>Rótulos y Normativa</h3>
+                        <p>Diseño y validación de rótulos conformes al CAA.</p>
+                        <a href="rotulos-normativa.html" class="service-link">Ver más →</a>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">❓</div>
+                        <h3>Preguntas Frecuentes</h3>
+                        <p>Respuestas a consultas comunes sobre registros.</p>
+                        <a href="preguntas-frecuentes.html" class="service-link">Ver FAQs →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Por qué contactarnos -->
+        <section class="section">
+            <div class="container">
+                <h2 class="text-center">¿Por Qué Contactarnos?</h2>
+                <p class="text-center text-muted mb-2xl">Beneficios de trabajar con nosotros</p>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">✓</div>
+                        <h3>Consulta Gratuita</h3>
+                        <p>Primera consulta sin cargo para evaluar su caso y brindar orientación inicial.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">⚡</div>
+                        <h3>Respuesta Rápida</h3>
+                        <p>Respondemos todas las consultas en menos de 24 horas hábiles.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🎯</div>
+                        <h3>Asesoramiento Personalizado</h3>
+                        <p>Cada proyecto es único. Ofrecemos soluciones adaptadas a sus necesidades.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">📊</div>
+                        <h3>Presupuesto Sin Compromiso</h3>
+                        <p>Le brindamos un presupuesto detallado sin obligación de contratación.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🤝</div>
+                        <h3>Experiencia Comprobada</h3>
+                        <p>Años de trayectoria gestionando registros sanitarios exitosamente.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">💼</div>
+                        <h3>Confidencialidad</h3>
+                        <p>Toda la información compartida es tratada con absoluta confidencialidad.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Consultoría Regulatoria</h4>
+                    <p style="color: var(--color-gray-light);">
+                        Especialistas en asuntos regulatorios y registros sanitarios en Argentina. Soluciones
+                        profesionales para su negocio.
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Servicios</h4>
+                    <ul class="footer-links">
+                        <li><a href="consultoria-regulatoria.html" class="footer-link">Consultoría Regulatoria</a></li>
+                        <li><a href="registros-sanitarios-anmat.html" class="footer-link">Registros ANMAT</a></li>
+                        <li><a href="registros-productos-importados.html" class="footer-link">Productos Importados</a>
+                        </li>
+                        <li><a href="envases-contacto-alimentos.html" class="footer-link">Envases y Alimentos</a></li>
+                        <li><a href="rotulos-normativa.html" class="footer-link">Rótulos y Normativa</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Información</h4>
+                    <ul class="footer-links">
+                        <li><a href="preguntas-frecuentes.html" class="footer-link">Preguntas Frecuentes</a></li>
+                        <li><a href="contacto.html" class="footer-link">Contacto</a></li>
+                        <li><a href="index.html#servicios" class="footer-link">Nuestros Servicios</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul class="footer-links">
+                        <li style="color: var(--color-gray-light);">📧 info@consultoriaregulatoriaargentina.com</li>
+                        <li style="color: var(--color-gray-light);">📱 WhatsApp: +54 9 11 XXXX-XXXX</li>
+                        <li style="color: var(--color-gray-light);">📍 Buenos Aires, Argentina</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Consultoría Regulatoria Argentina. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5491XXXXXXXXX?text=Hola,%20quiero%20hacer%20una%20consulta" class="whatsapp-float"
+        target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M16 0c-8.837 0-16 7.163-16 16 0 2.825 0.737 5.607 2.137 8.048l-2.137 7.952 7.933-2.127c2.42 1.37 5.173 2.127 8.067 2.127 8.837 0 16-7.163 16-16s-7.163-16-16-16zM16 29.467c-2.482 0-4.908-0.646-7.07-1.87l-0.507-0.292-5.247 1.408 1.417-5.267-0.321-0.532c-1.356-2.244-2.072-4.821-2.072-7.447 0-7.51 6.11-13.62 13.62-13.62s13.62 6.11 13.62 13.62c0 7.51-6.11 13.62-13.62 13.62zM21.305 19.26c-0.346-0.174-2.049-1.007-2.366-1.123-0.316-0.117-0.547-0.174-0.776 0.174s-0.892 1.123-1.094 1.347c-0.201 0.227-0.402 0.254-0.748 0.080-0.346-0.174-1.461-0.539-2.785-1.722-1.031-0.922-1.727-2.061-1.929-2.407-0.201-0.346-0.022-0.533 0.152-0.707 0.156-0.155 0.346-0.402 0.518-0.603 0.174-0.201 0.231-0.346 0.346-0.574 0.117-0.227 0.058-0.428-0.028-0.603-0.087-0.174-0.776-1.87-1.063-2.565-0.28-0.672-0.56-0.58-0.776-0.591-0.2-0.010-0.428-0.012-0.656-0.012s-0.603 0.087-0.92 0.428c-0.316 0.346-1.206 1.179-1.206 2.873s1.235 3.333 1.406 3.561c0.174 0.227 2.424 3.8 5.876 5.332 0.821 0.363 1.462 0.580 1.962 0.742 0.825 0.262 1.577 0.225 2.168 0.137 0.661-0.099 2.049-0.838 2.335-1.647 0.289-0.808 0.289-1.501 0.201-1.647-0.087-0.174-0.316-0.262-0.662-0.436z" />
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
